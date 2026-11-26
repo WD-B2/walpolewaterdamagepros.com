@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://walpolewaterdamagepros.com/sitemap.xml
